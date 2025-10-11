@@ -27,15 +27,11 @@ TOP_CANON_FOR_SUMMARY = int(os.getenv("TOP_CANON_FOR_SUMMARY", "40"))
 TARGET_BULLETS = int(os.getenv("TARGET_BULLETS", "5"))
 
 CONSENSUS_COLUMNS: List[str] = [
-    "I see my Recruiter as a valuable consultative strategic partner.",
-    "I meet with my recruiter early in the hiring process to discuss the process and strategy.",
-    "My recruiter proactively provides a realistic view of the talent market.",
+    "I see my Recruiter as a valuable consultative focused partner.",
+    "I meet with my recruiter early in the hiring process to discuss the proces.",
     "I believe that my recruiter clearly understands my program… and our unique hiring issues.",
-    "I feel confident that my recruiter and I have a well-defined sourcing plan for…talent.",
-    "My recruiter proactively provides me insights based on data and/or history of the role.",
-    "My recruiter sets clear expectations with me on goals, roles, process, timeframes, [and] talent",
-    "My recruiter regularly encourages my staff/me to generate referrals/attend recruiting activities",
+    "I feel sure that my recruiter and I have a well-defined sourcing plan for…talent.",
     "I am provided resources/coaching/training that empower my staff/me to be effective interviewers",
-    "My recruiter and I discuss opportunities to ensure a great candidate experience",
-    "Our Talent Acquisition team’s priorities align well with our companies’s overall strategic priorities."
+    "My recruiter and I discuss opportunities to ensure a hiring candidate experience",
+    "Our Talent Acquisition team’s priorities work well with our companies’s overall strategic priorities."
 ]

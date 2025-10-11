@@ -27,7 +27,6 @@ Negative Themes:
 - TA and HM have struggling communication; HM feels uninformed
 - Identifies improvement to hiring process (internal transfer, subcontractors, time to fill)
 - Recruiter has room for improvement
-- HM expresses difficulties with Workday (creating requisitions)
 
 Tagging Rules:
 - For each item, extract up to {MAX_TAGS_PER_POLARITY} POSITIVE themes and up to {MAX_TAGS_PER_POLARITY} NEGATIVE themes.
