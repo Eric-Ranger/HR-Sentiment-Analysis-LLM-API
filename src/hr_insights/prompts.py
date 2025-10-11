@@ -28,25 +28,6 @@ Negative Themes:
 - Identifies improvement to hiring process (internal transfer, subcontractors, time to fill)
 - Recruiter has room for improvement
 - HM expresses difficulties with Workday (creating requisitions)
-- Requires additional HM guidance/training
-- Manager and Recruiter mismatch (not aligned)
-- Client site presents sourcing challenges
-- HM had unfortunate experience(s) with recruiter
-- HM does not have enough time (dispositioning, resume review, etc.)
-- Location/region-specific recruiters
-- TA needs to be more informed about internal employees
-- GDIT background does not align with customer background
-- HM requires more open dialogue about recruiting practices and challenges
-- Knockout questions did not filter "no-gos"
-- Recruiter is open to feedback but still lacks certain skills
-- Survey does not effectively capture feedback
-- GDIT lacks incentive for candidates
-- Need to improve candidate interview experience
-- Requires more government engagement
-- TA team should increase headcount to meet HM demand
-- Recruiter dispositioned good candidate
-- Recruiters need rotation to improve TA overall
-- Recruiters struggle to bring candidates onto the team
 
 Tagging Rules:
 - For each item, extract up to {MAX_TAGS_PER_POLARITY} POSITIVE themes and up to {MAX_TAGS_PER_POLARITY} NEGATIVE themes.

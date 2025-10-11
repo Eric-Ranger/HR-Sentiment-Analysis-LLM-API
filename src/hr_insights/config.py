@@ -37,5 +37,5 @@ CONSENSUS_COLUMNS: List[str] = [
     "My recruiter regularly encourages my staff/me to generate referrals/attend recruiting activities",
     "I am provided resources/coaching/training that empower my staff/me to be effective interviewers",
     "My recruiter and I discuss opportunities to ensure a great candidate experience",
-    "Our Talent Acquisition team’s priorities align well with GDIT’s overall strategic priorities."
+    "Our Talent Acquisition team’s priorities align well with our companies’s overall strategic priorities."
 ]
